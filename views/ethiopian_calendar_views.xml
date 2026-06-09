@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_ethiopian_calendar_month_list" model="ir.ui.view">
+        <field name="name">ethiopian.calendar.month.list</field>
+        <field name="model">ethiopian.calendar.month</field>
+        <field name="arch" type="xml">
+            <list string="Ethiopian Calendar Months">
+                <field name="name"/>
+                <field name="year"/>
+                <field name="date_from"/>
+                <field name="date_to"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_ethiopian_calendar_month_form" model="ir.ui.view">
+        <field name="name">ethiopian.calendar.month.form</field>
+        <field name="model">ethiopian.calendar.month</field>
+        <field name="arch" type="xml">
+            <form string="Ethiopian Calendar Month">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="year"/>
+                        </group>
+                        <group>
+                            <field name="date_from"/>
+                            <field name="date_to"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_ethiopian_calendar_month" model="ir.actions.act_window">
+        <field name="name">Ethiopian Calendar</field>
+        <field name="res_model">ethiopian.calendar.month</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+          <p class="o_view_nocontent_smiling_face">
+            Define Ethiopian calendar months.
+          </p>
+          <p>
+            You can configure specific Gregorian start and end dates for Ethiopian months, handling leap years or custom fiscal mappings.
+          </p>
+        </field>
+    </record>
+
+    <menuitem id="menu_ethiopian_calendar_month"
+              name="Ethiopian Fiscal Months"
+              parent="account.account_account_menu"
+              action="action_ethiopian_calendar_month"/>
+</odoo>

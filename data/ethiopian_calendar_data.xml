@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Ethiopian Year 2017 (2024-2025 Gregorian) -->
+        <record id="eth_2017_1" model="ethiopian.calendar.month">
+            <field name="name">Meskerem</field>
+            <field name="year">2017</field>
+            <field name="date_from">2024-09-11</field>
+            <field name="date_to">2024-10-10</field>
+        </record>
+        <record id="eth_2017_2" model="ethiopian.calendar.month">
+            <field name="name">Tikimt</field>
+            <field name="year">2017</field>
+            <field name="date_from">2024-10-11</field>
+            <field name="date_to">2024-11-09</field>
+        </record>
+        <record id="eth_2017_3" model="ethiopian.calendar.month">
+            <field name="name">Hidar</field>
+            <field name="year">2017</field>
+            <field name="date_from">2024-11-10</field>
+            <field name="date_to">2024-12-09</field>
+        </record>
+        <record id="eth_2017_4" model="ethiopian.calendar.month">
+            <field name="name">Tahsas</field>
+            <field name="year">2017</field>
+            <field name="date_from">2024-12-10</field>
+            <field name="date_to">2025-01-08</field>
+        </record>
+        <record id="eth_2017_5" model="ethiopian.calendar.month">
+            <field name="name">Tir</field>
+            <field name="year">2017</field>
+            <field name="date_from">2025-01-09</field>
+            <field name="date_to">2025-02-07</field>
+        </record>
+        <record id="eth_2017_6" model="ethiopian.calendar.month">
+            <field name="name">Yakatit</field>
+            <field name="year">2017</field>
+            <field name="date_from">2025-02-08</field>
+            <field name="date_to">2025-03-09</field>
+        </record>
+        <record id="eth_2017_7" model="ethiopian.calendar.month">
+            <field name="name">Maggabit</field>
+            <field name="year">2017</field>
+            <field name="date_from">2025-03-10</field>
+            <field name="date_to">2025-04-08</field>
+        </record>
+        <record id="eth_2017_8" model="ethiopian.calendar.month">
+            <field name="name">Myazya</field>
+            <field name="year">2017</field>
+            <field name="date_from">2025-04-09</field>
+            <field name="date_to">2025-05-08</field>
+        </record>
+        <record id="eth_2017_9" model="ethiopian.calendar.month">
+            <field name="name">Ginbot</field>
+            <field name="year">2017</field>
+            <field name="date_from">2025-05-09</field>
+            <field name="date_to">2025-06-07</field>
+        </record>
+        <record id="eth_2017_10" model="ethiopian.calendar.month">
+            <field name="name">Sene</field>
+            <field name="year">2017</field>
+            <field name="date_from">2025-06-08</field>
+            <field name="date_to">2025-07-07</field>
+        </record>
+        <record id="eth_2017_11" model="ethiopian.calendar.month">
+            <field name="name">Hamle</field>
+            <field name="year">2017</field>
+            <field name="date_from">2025-07-08</field>
+            <field name="date_to">2025-08-06</field>
+        </record>
+        <record id="eth_2017_12" model="ethiopian.calendar.month">
+            <field name="name">Nehasse</field>
+            <field name="year">2017</field>
+            <!-- Merged with Pagume, ends before the next Meskerem 1 (Sep 11) -->
+            <field name="date_from">2025-08-07</field>
+            <field name="date_to">2025-09-10</field>
+        </record>
+
+        <!-- Ethiopian Year 2018 (2025-2026 Gregorian) -->
+        <record id="eth_2018_1" model="ethiopian.calendar.month">
+            <field name="name">Meskerem</field>
+            <field name="year">2018</field>
+            <field name="date_from">2025-09-11</field>
+            <field name="date_to">2025-10-10</field>
+        </record>
+        <record id="eth_2018_2" model="ethiopian.calendar.month">
+            <field name="name">Tikimt</field>
+            <field name="year">2018</field>
+            <field name="date_from">2025-10-11</field>
+            <field name="date_to">2025-11-09</field>
+        </record>
+        <record id="eth_2018_3" model="ethiopian.calendar.month">
+            <field name="name">Hidar</field>
+            <field name="year">2018</field>
+            <field name="date_from">2025-11-10</field>
+            <field name="date_to">2025-12-09</field>
+        </record>
+        <record id="eth_2018_4" model="ethiopian.calendar.month">
+            <field name="name">Tahsas</field>
+            <field name="year">2018</field>
+            <field name="date_from">2025-12-10</field>
+            <field name="date_to">2026-01-08</field>
+        </record>
+        <record id="eth_2018_5" model="ethiopian.calendar.month">
+            <field name="name">Tir</field>
+            <field name="year">2018</field>
+            <field name="date_from">2026-01-09</field>
+            <field name="date_to">2026-02-07</field>
+        </record>
+        <record id="eth_2018_6" model="ethiopian.calendar.month">
+            <field name="name">Yakatit</field>
+            <field name="year">2018</field>
+            <field name="date_from">2026-02-08</field>
+            <field name="date_to">2026-03-09</field>
+        </record>
+        <record id="eth_2018_7" model="ethiopian.calendar.month">
+            <field name="name">Maggabit</field>
+            <field name="year">2018</field>
+            <field name="date_from">2026-03-10</field>
+            <field name="date_to">2026-04-08</field>
+        </record>
+        <record id="eth_2018_8" model="ethiopian.calendar.month">
+            <field name="name">Myazya</field>
+            <field name="year">2018</field>
+            <field name="date_from">2026-04-09</field>
+            <field name="date_to">2026-05-08</field>
+        </record>
+        <record id="eth_2018_9" model="ethiopian.calendar.month">
+            <field name="name">Ginbot</field>
+            <field name="year">2018</field>
+            <field name="date_from">2026-05-09</field>
+            <field name="date_to">2026-06-07</field>
+        </record>
+        <record id="eth_2018_10" model="ethiopian.calendar.month">
+            <field name="name">Sene</field>
+            <field name="year">2018</field>
+            <field name="date_from">2026-06-08</field>
+            <field name="date_to">2026-07-07</field>
+        </record>
+        <record id="eth_2018_11" model="ethiopian.calendar.month">
+            <field name="name">Hamle</field>
+            <field name="year">2018</field>
+            <field name="date_from">2026-07-08</field>
+            <field name="date_to">2026-08-06</field>
+        </record>
+        <record id="eth_2018_12" model="ethiopian.calendar.month">
+            <field name="name">Nehasse</field>
+            <field name="year">2018</field>
+            <field name="date_from">2026-08-07</field>
+            <field name="date_to">2026-09-10</field>
+        </record>
+    </data>
+</odoo>
